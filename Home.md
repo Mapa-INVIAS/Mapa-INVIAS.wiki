@@ -1,1 +1,5 @@
-Welcome to the Mapa-INVIAS wiki!
+El estudio realizado se centro en el desarrollo de un sistema de automatización para la generación de los insumos para la creación de los futuros mapas de vulnerabilidad faunísitca. Par esta versión, la meta se centró como resultado de todo el desarrollo y prueba la generación de la versión del mapa del 2025.
+
+El proceso de desarrollo dio inicio con el diseño del sistema, enfatizando en el flujo de datos y la demanda en el procesamiento de estos. Bajo estos creterios, se listan los requisitos técnicos y se selecciona la tecnología para su debida integración. El proceso de desarrollo se fundamentó en l uso de esos componentes, los cuales fueron siendo reemplazados y sustituidos en caso de ser necesarios. Estos cambios se deben en ocaciones a la falta de compatabilidad entre librerias y componentes, hecho que se presentó y es dificil de predecir a razón que las librerías van cambiando de versión y en ocaciones de estructura y funcionalidad.
+
+Otro aspecto, corresponde a la mutabilidad que experimentó la estructura y el diseño de procesos, a razón del proceso de integración en un solo sistema. Debido a que la responsabilidad de desarrollo de cada módulo se distirbuyo entre los distintos subgrupos de trabajo dentro del equipo técnico.
